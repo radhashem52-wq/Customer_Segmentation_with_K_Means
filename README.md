@@ -157,7 +157,7 @@ The results can help businesses better understand customer behavior and support 
 
 ---
 
-**Author:** YOUR NAME
+**Author:** Radin Hashemi
 
 **Project Type:** Unsupervised Machine Learning
 
